@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Home(){
   return (
-    <main className="p-8">
+    <main className="p-8 max-w-2x1">
       <h1 className="text-3x1 font-bold">
         Hi, I'm Mike Palapar
       </h1>
