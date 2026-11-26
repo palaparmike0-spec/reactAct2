@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function Home(){
   return (
     <main className="p-8">
@@ -8,6 +10,9 @@ export default function Home(){
         Welcome to my first next.js app.
 
       </p>
+      <Link href="/projects" className="mt-4 inline-block underline">
+        See my Projects
+      </Link>
     
     </main>
   )
