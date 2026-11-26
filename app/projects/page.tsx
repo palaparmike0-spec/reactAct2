@@ -1,9 +1,9 @@
 export const metadata = { title: "Projects | Mike Palapar" };
 
 const projects = [
-  { id: 1, name: "Project one", description: "One sentence about it." },
-  { id: 2, name: "Project two", description: "One sentence about it." },
-  { id: 3, name: "Project three", description: "One sentence about it." },
+  { id: 1, name: "Project 1", description: "React next.js setup" },
+  { id: 2, name: "Project 2", description: "simple page, about, home, projects" },
+  { id: 3, name: "Project 3", description: "Projects Adding" },
 ];
 
 export default function ProjectsPage() {
