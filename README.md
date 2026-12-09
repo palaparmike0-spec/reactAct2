@@ -1,8 +1,11 @@
-Why do we "await params" in Next.js 16?
-    - it is becuase params is a promise instead of a plain object. Routes values may not be ready when the page is rendering so we write const {slug} = await params. It is needed in an async component to get the real value.
+1. **Which files are Client Components, and why?**
+   'project-search.tsx' adn `favorite-button.tsx'. They use useState and
+   respond to typing and clicks, which only work in the browser.
 
-When does "loading.tsx" show, and when does"error.tsx" show?
-    - The loading.ts shows when the page is still loading during the delay written in the code. Error.tsx appears when something in the code has an error while rendering. It replaces the page with an errir message and try again button.
+2. **Why is /projects not a Client Component?**
+   It only reads the project data and shows it, with no state or events,
+   so it can stay on the server and send less code to the browser.
 
-Why must "error.tsx" starts with "use client"?
-    - It starts with the use client because the errors only work in client components. Try again button also needs a click handler which is a server component doesnt have.
+3. **How does the list get from the server page to the search box?**
+   The server page imports the search component and passes the projects
+   array as a prop: '<ProjectSearch projects={projects}/>'.
